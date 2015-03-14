@@ -28,7 +28,7 @@ Run the following commands to download the Vagrantfile and start the provisionin
 	curl -L https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/devstack/Vagrantfile > Vagrantfile
 	OPENEDX_VERSION="aspen.1" vagrant up
 	
-This will run the Aspen edX release. If you want to try Birc, use:
+This will run the Aspen edX release. If you want to try Birch, use:
 
 	OPENEDX_VERSION="named-release/birch" vagrant up
 	
