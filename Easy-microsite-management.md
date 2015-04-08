@@ -17,21 +17,17 @@ In order to test [microsites](https://github.com/appsembler/edx-platform/commits
 
 5. SSH into the devstack: `vagrant ssh`
 
-6. Set Appsembler fork as git origin and update the repo, just in case:
-
-  1. `cd /edx/app/edxapp/edx-platform` 
-  2. `git remote set-url origin https://github.com/appsembler/edx-platform.git`
-  3. `git fetch`
-
-7. Create `/edx/app/edx_ansible/server-vars.yml` and add the following line to it:
+6. Create `/edx/app/edx_ansible/server-vars.yml` and add the following lines to it:
 
          EDXAPP_SESSION_COOKIE_DOMAIN: ".devstack.dev"
+         edx_platform_repo: "https://github.com/appsembler/edx-platform.git"
+         edx_platform_version: "feature/easy-microsite-management"
 
-8. Update the installation: 
+7. Update the installation: 
 
          /edx/bin/update edx-platform feature/easy-microsite-management
 
-9. Turn user `staff` into Django superuser:
+8. Turn user `staff` into Django superuser:
 
          sudo su edxapp
          cd /edx/app/edxapp/edx-platform
@@ -42,10 +38,10 @@ In order to test [microsites](https://github.com/appsembler/edx-platform/commits
          me.is_staff = True
          me.save()
     
-10. Migrate the DB, just in case:
+9. Migrate the DB, just in case:
 
          python manage.py cms syncdb --migrate --settings devstack
 
-11. Run `paver devstack [--fast] studio`, then, on the host, visit http://devstack.dev:8001/admin, log in as "staff" (password: "edx") and create some microsites
+10. Run `paver devstack [--fast] studio`, then, on the host, visit http://devstack.dev:8001/admin, log in as "staff" (password: "edx") and create some microsites
 
 12. Run `paver devstack [--fast] lms`, the microsites should be working now: http://site1.devstack.dev:8000/, http://site2.devstack.dev:8000/
