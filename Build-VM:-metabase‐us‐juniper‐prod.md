@@ -45,6 +45,7 @@ docker pull gcr.io/cloudsql-docker/gce-proxy:1.19.1
 Add this to `/etc/hosts`:
 
 ```sh
+# Taken from https://console.cloud.google.com/sql/instances?referrer=search&inv=1&invt=AbjXSQ&project=appsembler-tahoe-0
 34.74.105.14 metabase-us-juniper-prod
 34.74.15.231 prod-tahoe-us-juniper-mysql-replica
 35.231.198.184 prod-tahoe-us-juniper-postgresql-replica
