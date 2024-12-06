@@ -1,3 +1,5 @@
+# metabase-us-juniper-prod
+
 This document outlines how to create the metabase VM from scratch using the Build managed VMs.
 
 Create VM on Build:
@@ -105,7 +107,7 @@ ExecStart=/usr/bin/docker run \
 WantedBy=multi-user.target
 ```
 
-Create the `service_account_key.json` file and paste json:
+Create the `service_account_key.json` file and paste json. The secret is on 1P or you can get it with the command below:
 
 ```sh
 # To get the service_account_key.json
