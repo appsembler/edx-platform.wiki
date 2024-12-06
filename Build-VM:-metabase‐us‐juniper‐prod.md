@@ -48,7 +48,7 @@ Add this to `/etc/hosts`:
 35.231.198.184 prod-tahoe-us-juniper-postgresql-replica
 ```
 
-Create `/usr/local/bin/get_postgres_password.sh`:
+Create `/usr/local/bin/get_postgres_password.sh` (password on 1P "Appsembler PostgreSQL prod password"):
 
 ```sh
 vi /usr/local/bin/get_postgres_password.sh
