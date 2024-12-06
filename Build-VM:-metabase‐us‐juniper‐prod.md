@@ -1,6 +1,6 @@
 This document outlines how to create the metabase VM from scratch using the Build managed VMs.
 
-Create VM on Build:
+Create VM on Build in the `appsembler` team:
 
 - https://app.build.io/vm/instances/new
 
