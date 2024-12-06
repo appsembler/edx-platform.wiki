@@ -161,6 +161,16 @@ Check that services are up and running:
 systemctl list-units
 ```
 
+Update Cloud DNS here:
+
+- https://console.cloud.google.com/net-services/dns/zones/metabase-us-juniper-prod/details?inv=1&invt=AbjXLA&project=appsembler-tahoe-0
+
+Change the A record to point to the Build cluster:
+
+```sh
+34.117.209.185 -> 66.151.49.1
+```
+
 Create the service and the ingress:
 
 ```yaml
@@ -236,16 +246,6 @@ spec:
       app: metabase-us-juniper-staging
   policyTypes:
     - Ingress
-```
-
-Update Cloud DNS here:
-
-- https://console.cloud.google.com/net-services/dns/zones/metabase-us-juniper-prod/details?inv=1&invt=AbjXLA&project=appsembler-tahoe-0
-
-Change the A record to point to the Build cluster:
-
-```sh
-34.117.209.185 -> 66.151.49.1
 ```
 
 Curl or open the browsere here to check it works:
