@@ -1,5 +1,3 @@
-# metabase-us-juniper-prod
-
 This document outlines how to create the metabase VM from scratch using the Build managed VMs.
 
 Create VM on Build:
