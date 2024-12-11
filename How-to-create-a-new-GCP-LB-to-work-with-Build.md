@@ -19,9 +19,9 @@ spec:
     protocol: TCP
     targetPort: 22
   - name: http-port
-    port: 80
+    port: 443
     protocol: TCP
-    targetPort: 80
+    targetPort: 443
   selector:
     app: staging-tahoe-us-juniper-edxapp-0
   type: LoadBalancer
