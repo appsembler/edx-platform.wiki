@@ -54,6 +54,12 @@ After creating the LB, you can update the Cloud DNS entries to point to the new 
 
 Now that the LB has been created we can add the certificates to it:
 
+List certs:
+
+```sh
+gcloud compute ssl-certificates list
+```
+
 List proxies:
 
 ```sh
