@@ -68,12 +68,6 @@ gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
  gcloud compute backend-services add-backend lb-backend-edxapp-us-juniper-staging \
     --network-endpoint-group=staging-build-edx \
     --global
-
-# set request forwarded to port 80
- gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
-    --protocol=HTTP \
-    --port-name=http \
-    --global
 ```
 
 # To revert changes
@@ -94,10 +88,20 @@ gcloud compute backend-services add-backend lb-backend-edxapp-us-juniper-staging
 gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --health-checks=https-edxapp-us-juniper-staging \
     --global
+```
 
+Useful commands:
+
+```
 # set port to https 
 gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --protocol=HTTPS \
     --port-name=https \
+    --global
+
+# set port to http
+ gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
+    --protocol=HTTP \
+    --port-name=http \
     --global
 ```
