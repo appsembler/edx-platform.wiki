@@ -28,6 +28,10 @@ spec:
 EOF
 ```
 
+After the service has been created, a new external IP will be assigned. This will be used in the NEG.
+
+<img width="1106" alt="Screenshot 2024-12-11 at 15 19 05" src="https://github.com/user-attachments/assets/c06a219c-7050-4529-a004-872d645be392">
+
 Then create the NEG if not done (already did for staging and prod - it might be worth checking that IPs match):
 - https://console.cloud.google.com/compute/networkendpointgroups/list?inv=1&invt=Abjz2g&project=appsembler-tahoe-0
 
