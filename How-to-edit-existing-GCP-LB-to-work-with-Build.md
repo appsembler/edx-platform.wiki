@@ -100,7 +100,7 @@ gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --global
 
 # set port to http
- gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
+gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --protocol=HTTP \
     --port-name=http \
     --global
