@@ -40,15 +40,15 @@ Then create the LB following the examples in the screenshots:
 
 After creating the LB, you can update the Cloud DNS entries to point to the new LB IP.
 
-<img width="1090" alt="Screenshot 2024-12-11 at 17 57 01" src="https://github.com/user-attachments/assets/33c1baef-ee7a-4948-b4fd-3ac1abe0002a">
+<img width="1055" alt="Screenshot 2024-12-11 at 18 04 43" src="https://github.com/user-attachments/assets/784590de-f524-40c1-b8f9-93f14cae4e6d">
 
-<img width="1363" alt="Screenshot 2024-12-11 at 17 57 30" src="https://github.com/user-attachments/assets/ceee27d1-1804-4436-9f05-1b73a6d14af2">
+<img width="1352" alt="Screenshot 2024-12-11 at 18 05 13" src="https://github.com/user-attachments/assets/96bf83fe-79ea-4618-a0b3-2c341979c68a">
 
-<img width="1575" alt="Screenshot 2024-12-11 at 17 58 12" src="https://github.com/user-attachments/assets/6367ce14-1ef5-42fc-a9a1-ac85af304bc3">
+<img width="1562" alt="Screenshot 2024-12-11 at 18 05 40" src="https://github.com/user-attachments/assets/bdd2e282-0c0e-4271-a39c-9a34af12bee1">
 
-<img width="1331" alt="Screenshot 2024-12-11 at 17 58 29" src="https://github.com/user-attachments/assets/406a3615-d232-42be-970b-c382b0f99a58">
+<img width="1552" alt="Screenshot 2024-12-11 at 18 06 00" src="https://github.com/user-attachments/assets/9f3c5de0-c34f-4e28-ab82-897543718996">
 
-<img width="1949" alt="Screenshot 2024-12-11 at 17 58 43" src="https://github.com/user-attachments/assets/d7777482-4fa5-448d-89e6-f862c5331534">
+<img width="1706" alt="Screenshot 2024-12-11 at 18 06 12" src="https://github.com/user-attachments/assets/b94ee272-cd31-4bbd-b152-bea92e65fea6">
 
 # Certificates
 
