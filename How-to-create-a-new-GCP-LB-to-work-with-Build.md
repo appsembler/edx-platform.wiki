@@ -45,3 +45,20 @@ After creating the LB, you can update the Cloud DNS entries to point to the new 
 <img width="1661" alt="Screenshot 2024-12-11 at 15 16 46" src="https://github.com/user-attachments/assets/d664dc7c-da5f-4f8d-8a00-13d956cba4e7">
 
 <img width="1648" alt="Screenshot 2024-12-11 at 15 17 06" src="https://github.com/user-attachments/assets/185d6e71-09a1-4cb0-9a58-1a7ffd5c580e">
+
+# Certificates
+
+Now that the LB has been created we can add the certificates to it:
+
+List proxies:
+
+```sh
+gcloud compute target-https-proxies list
+```
+
+Add certificates:
+
+```sh
+gcloud compute target-https-proxies update prod-build-edx-target-proxy --ssl-certificates=tahoe-us-juniper-prod-wildcard,custom-domains-000,custom-domains-002,custom-domains-003,custom-domains-004,custom-domains-005,custom-domains-006,custom-domains-007,custom-domains-008,custom-domains-009
+```
+
