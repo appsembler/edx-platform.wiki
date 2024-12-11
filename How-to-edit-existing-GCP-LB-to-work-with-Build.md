@@ -95,7 +95,8 @@ gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --health-checks=https-edxapp-us-juniper-staging \
     --global
 
-# set port to https gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
+# set port to https 
+gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --protocol=HTTPS \
     --port-name=https \
     --global
