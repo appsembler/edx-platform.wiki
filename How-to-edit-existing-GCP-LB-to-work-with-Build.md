@@ -50,7 +50,7 @@ gcloud compute network-endpoint-groups list
 gcloud compute backend-services describe lb-backend-edxapp-us-juniper-staging --global
 ```
 
-# Remove existing backend
+# Replace existing backend
 
 ```sh
 # remove instance group from backend service
