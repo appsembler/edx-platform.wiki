@@ -1,0 +1,46 @@
+This page shows how to create a new LB from scratch that points to an external IP on Build.
+
+I will skip the VM creation step since this is strictly related to the LB network setup.
+Assume that the below service points to an existing VM.
+
+First create the service on k8s:
+
+```yaml
+k create -f - <<EOF
+apiVersion: v1
+kind: Service
+metadata:
+  name: staging-tahoe-us-juniper-edxapp-0
+  namespace: bld-appsembler-vms
+spec:
+  ports:
+  - name: ssh-port
+    port: 22
+    protocol: TCP
+    targetPort: 22
+  - name: http-port
+    port: 80
+    protocol: TCP
+    targetPort: 80
+  selector:
+    app: staging-tahoe-us-juniper-edxapp-0
+  type: LoadBalancer
+EOF
+```
+After the service has been created, a new external IP will be assigned. This will be used in the NEG.
+
+<img width="1106" alt="Screenshot 2024-12-11 at 15 19 05" src="https://github.com/user-attachments/assets/c06a219c-7050-4529-a004-872d645be392">
+
+Then create the NEG if not done (already did for staging and prod - it might be worth checking that IPs match):
+- https://console.cloud.google.com/compute/networkendpointgroups/list?inv=1&invt=Abjz2g&project=appsembler-tahoe-0
+
+Then create the LB following the examples in the screenshots:
+- https://console.cloud.google.com/net-services/loadbalancing/list/loadBalancers?project=appsembler-tahoe-0&inv=1&invt=Abjz_A
+
+After creating the LB, you can update the Cloud DNS entries to point to the new LB IP.
+
+<img width="1354" alt="Screenshot 2024-12-11 at 15 15 53" src="https://github.com/user-attachments/assets/2394a5dd-c3d8-4b90-9e24-7c37a42fd8ec">
+
+<img width="1661" alt="Screenshot 2024-12-11 at 15 16 46" src="https://github.com/user-attachments/assets/d664dc7c-da5f-4f8d-8a00-13d956cba4e7">
+
+<img width="1648" alt="Screenshot 2024-12-11 at 15 17 06" src="https://github.com/user-attachments/assets/185d6e71-09a1-4cb0-9a58-1a7ffd5c580e">
