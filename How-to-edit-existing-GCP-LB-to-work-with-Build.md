@@ -1,5 +1,7 @@
 This document explains how to EDIT an existing LB on GCP so that it points to an external IP on the Build k8s cluster.
 
+When doing this procedure there is no need to reassign the certificates to a new LB proxy and the rest of the configuration can remain the same.
+
 I will skip the VM creation step since this is strictly related to the LB network setup.
 Assume that the below service points to an existing VM.
 
