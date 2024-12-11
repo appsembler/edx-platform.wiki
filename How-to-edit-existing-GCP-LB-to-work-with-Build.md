@@ -65,7 +65,7 @@ gcloud compute backend-services update lb-backend-edxapp-us-juniper-staging \
     --global
 
 # add neg to backend service (select 1, global when asked)
- gcloud compute backend-services add-backend lb-backend-edxapp-us-juniper-staging \
+gcloud compute backend-services add-backend lb-backend-edxapp-us-juniper-staging \
     --network-endpoint-group=staging-build-edx \
     --global
 ```
